@@ -73,6 +73,7 @@ append-only journal. This exists because the failure mode it prevents is invisib
 
 - Retrieval pipeline running end to end: plant gate → encoder → embedding → ANN search →
   taxonomy resolution, with per-rank thresholds and abstention
+- **Recall@1 69.2%, Recall@5 94.1%** on the Pl@ntNet-300K validation set
 - BioCLIP-2 encoder, 768-dimensional embeddings, 5 prototypes per species, top-10 neighbours
 - Species index backed by SQLite with vector search, so the catalogue grows without retraining
 - Ingestion from GBIF-backed providers, with strict synonym handling and per-source gating
